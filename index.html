@@ -1,0 +1,64 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>K‑Profiles Style Demo</title>
+<link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+<header class="site-header">
+<div class="wrap topbar">
+<a class="brand" href="#">
+<div class="logo">KP</div>
+<span>K‑Profiles Demo</span>
+</a>
+<div class="searchbar">
+<input id="q" type="search" placeholder="Search profiles…" />
+</div>
+</div>
+</header>
+
+
+<main>
+<aside class="sidebar">
+<h3>Filter by Type</h3>
+<div id="typeFilters" class="filters">
+<div class="chip active" data-type="all">All</div>
+<div class="chip" data-type="group">Groups</div>
+<div class="chip" data-type="solo">Soloists</div>
+<div class="chip" data-type="member">Members</div>
+</div>
+</aside>
+
+
+<section class="content">
+<div class="toolbar">
+<select id="sort">
+<option value="relevance">Relevance</option>
+<option value="name">Name (A–Z)</option>
+</select>
+<button id="resetBtn">Reset</button>
+</div>
+<div id="results" class="profiles"></div>
+</section>
+</main>
+
+
+<footer>
+<div class="wrap">© <span id="year"></span> K‑Profiles Style Demo</div>
+</footer>
+
+
+<dialog id="profileModal" class="profile-modal">
+<div class="modal-card">
+<img id="modalImg" alt="" />
+<h2 id="modalTitle"></h2>
+<p id="modalAbout"></p>
+<form method="dialog"><button>Close</button></form>
+</div>
+</dialog>
+
+
+<script src="app.js"></script>
+</body>
+</html>
